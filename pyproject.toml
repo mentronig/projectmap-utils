@@ -1,21 +1,20 @@
 [build-system]
-requires = ["setuptools", "wheel"]
+requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "projectmap-utils"
-version = "0.1.0"
-description = "Utility zum Aktualisieren einer zentralen Projektmappe in Markdown."
-authors = [
-    { name="Mentronig", email="mentronig@mentronig.com" }
-]
+version = "0.3.0"
+description = "Wiederverwendbares Utility zum Aktualisieren einer zentralen Projektmappe (Markdown)."
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text="MIT" }
+license = "MIT"
+authors = [{ name="Mentronig", email="mentronig@mentronig.com" }]
 dependencies = []
 
-[tool.setuptools]
-packages = ["projectmap_utils"]
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["projectmap_utils*"]
 
 [project.urls]
 Homepage = "https://github.com/projectmap-utils"
